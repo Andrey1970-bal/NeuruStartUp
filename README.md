@@ -1,4 +1,4 @@
-# NeoroStartUp
+# NeuroStartUp
 ![](http://netology-code.github.io/git-homeworks/introduction/assets/logo.png)
 *NeoroStartUp* - динамически развивающийся стартап, специализирующийся на поиске с использованием новейших технологий искусственного интеллекта.
 Наши преимущества:
